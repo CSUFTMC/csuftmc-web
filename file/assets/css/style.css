@@ -1,0 +1,504 @@
+﻿/* 继承 Astral 主题的基础样式，并进行自定义 */
+
+/* 页面整体背景 */
+body {
+    background-color: #f4f4f4;
+    color: #333; 
+    font-family: 'Open Sans', sans-serif; 
+    line-height: 1.7;
+    background-size: cover;
+}
+
+/* 覆盖导航栏链接的默认透明度 */
+#nav a.icon.solid {
+    opacity: 1 !important; 
+}
+
+#nav a.icon.solid img {
+    opacity: 1 !important;
+}
+
+#nav a {
+    color: #6f6f6f;
+    border-radius: 4px; 
+    margin-right: 0.5em; 
+    backdrop-filter: blur(5px); 
+    -webkit-backdrop-filter: blur(5px); 
+    display: inline-block; 
+    text-decoration: none; 
+}
+
+#nav a:hover {
+    background-color: rgba(255, 255, 255, 0.8); 
+}
+
+#nav a span {
+   
+}
+
+/* 主要内容区域 */
+#main {
+    background-color: rgba(244, 244, 244, 0.35); 
+    backdrop-filter: blur(3px); 
+    -webkit-backdrop-filter: blur(10px); 
+    border-radius: 10px;
+}
+
+.panel {
+    background-color: rgba(255, 255, 255, 0.1); 
+    border-radius: 15px; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); 
+    padding: 2em; 
+    margin-bottom: 2em;
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px); 
+}
+
+.panel header h1,
+.panel header h2 {
+    color: rgba(0, 0, 0, 0.9);
+    font-weight: bold;
+   
+}
+
+.panel header h1 {
+    font-size: 2.5em;
+}
+
+.panel header h2 {
+    font-size: 2em;
+    border-bottom: 2px solid #1e1e1e;
+    padding-bottom: 0.5em;
+}
+
+.panel p {
+    color: rgba(0, 0, 0, 0.8);
+    line-height: 1.8;
+    margin-bottom: 1em;
+	font-weight: 550;
+}
+
+/* 首页 (intro panel) */
+.intro header p {
+    font-size: 1.2em;
+    color: rgba(0, 0, 0, 0.8);
+}
+
+.intro header strong {
+    color: #5a5a5a;
+    font-weight: bold;
+}
+
+.intro header img {
+    border-radius: 0; 
+}
+
+/* 服务器列表 (list panel)  */
+.custom-server-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    padding: 0px;
+    background: transparent; 
+}
+
+.server-item {
+    /*background-color: #f9f9f9;*/
+    background-color: rgb(249, 249, 249, 0.5);
+    border: 1px solid rgba(249, 249, 249, 0.3);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+    box-sizing: border-box; 
+    min-width: 0; 
+}
+
+.server-item:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.server-item h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #333;
+    overflow-wrap: break-word; 
+    word-break: break-word; 
+}
+
+.server-item p {
+    color: #2c2c2c;
+    margin-bottom: 8px;
+    line-height: 1.6;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.server-item p:last-child {
+    color: #777;
+    font-style: italic;
+}
+
+.server-item a button {
+    display: block; 
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+/* 手机屏幕适配 */
+@media (max-width: 768px) {
+    .custom-server-list {
+        grid-template-columns: 1fr; /* 在小屏幕下，服务器列表每行显示一个 */
+    }
+}
+
+iframe {
+    width: 100%; 
+    height: auto; 
+    max-width: 100%; 
+    display: block; 
+    aspect-ratio: 16 / 9; 
+}
+
+.offline {
+    background-color: #ffe0e0;
+    color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: normal;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.player-list {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3px;
+}
+
+.icon.solid img {
+    display: block; 
+    max-width: 100%; 
+    height: auto;    
+    vertical-align: middle; 
+    margin-right: 0.5em;
+}
+
+a.icon.solid img#CeceportsImage {
+    padding: 3px; 
+}
+
+.player-list li {
+    display: flex;
+    align-items: center;
+}
+
+.player-list img {
+    width: 36px;
+    height: 36px;
+    margin-right: 2px;
+}
+
+.player-list span {
+    font-size: 16px;
+    color: rgba(0,0,0,0.75);
+	font-weight: 450;
+	word-break: break-word;
+}
+
+/* 服务器预览 (preview panel) */
+#preview .row {
+    display: flex; 
+    flex-wrap: wrap; 
+    margin-left: -1em;
+    margin-right: -1em;
+}
+
+#preview .col-4 {
+    width: calc(33.333% - 2em); /* 默认情况下每行显示 3 张图片 */
+    margin: 1em;
+}
+
+#preview .col-4 {
+    width: calc(25% - 1em); 
+    margin: 0.5em; 
+}
+
+/* 小屏幕下每行显示 1 张图片 */
+@media (max-width: 768px) {
+    #preview .col-4 {
+        width: calc(100% - 2em);
+    }
+}
+
+#preview .image.fit img {
+    border-radius: 0; 
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+/* 加入我们 (contact panel) */
+#contact {
+    
+}
+
+#contact {
+    display: flex;
+    flex-direction: column; 
+    gap: 1em; 
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* 页脚  */
+#footer {
+    /*background-color: #333;*/
+    color: #f0f0f0;
+    padding: 2em;
+    text-align: center;
+}
+#footer .copyright {
+    display: flex;           
+    list-style-type: none; 
+    /* padding-left: 0;       */
+    gap: 4px;            
+    /* align-items: center; */ /* 垂直居中对齐 */
+  }
+#footer ul.copyright li {
+    color: #ededed;
+    font-size: 0.9em;
+}
+
+#footer ul.copyright li a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+#footer ul.copyright li a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 992px) {
+    #preview .col-4 {
+        width: calc(50% - 1em); 
+    }
+}
+
+.panel {
+    padding: 1.5em;
+    margin-bottom: 1.5em;
+}
+
+.panel header h1 {
+    font-size: 2em;
+}
+
+.panel header h2 {
+    font-size: 1.6em;
+}
+
+#preview .col-4,
+#preview .col-6-medium,
+#preview .col-12-small {
+    width: calc(100% - 2em);
+}
+
+/* 排行榜样式 */
+.leaderboard-container {
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.leaderboard-section {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    /*background-color: #f9f9f9;*/
+    box-sizing: border-box;
+    background-color: rgb(249, 249, 249, 0.5);
+}
+
+.leaderboard-section-title {
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+.leaderboard-list {
+    list-style: none;
+    padding: 0;
+}
+
+.leaderboard-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    box-sizing: border-box;
+    min-width: 0; 
+}
+
+.leaderboard-item:last-child {
+    border-bottom: none;
+}
+
+.player-info {
+    display: flex;
+    align-items: center;
+    min-width: 0; 
+}
+
+.player-avatar {
+    width: 32px;
+    height: 32px;
+    margin-right: 8px;
+}
+
+.player-name {
+    font-weight: bold;
+    color: #555;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+    max-width: 60%; 
+    min-width: 0; 
+}
+
+.player-stat {
+    color: rgba(0,0,0,0.8);
+	font-weight: 500;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    white-space: nowrap; 
+    overflow: hidden;
+    text-overflow: ellipsis; 
+    min-width: 50px;
+    text-align: right;
+}
+
+/* 排行榜小屏幕适配 */
+@media (max-width: 768px) {
+    .leaderboard-item {
+        align-items: flex-start;
+    }
+
+
+
+    .player-name {
+        max-width: 100%;
+        white-space: normal;
+        overflow: visible;
+        text-overflow: clip;
+    }
+
+    .player-stat {
+        
+        white-space: normal;
+        overflow: visible;
+        text-overflow: clip;
+    }
+}
+
+/* 大屏幕适配  */
+@media (min-width: 769px) { 
+    .player-name {
+        white-space: normal; 
+        overflow: visible; 
+        text-overflow: clip; 
+        max-width: none; 
+    }
+
+    .player-stat {
+        white-space: normal; 
+        overflow: visible; 
+        text-overflow: clip;
+    }
+}
+
+/* 皮肤展示部分样式  */
+.skin-display-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+/*   padding: 10px 0; */
+	justify-content: center;
+}
+
+/* 每个皮肤卡片 */
+.skin-item {
+  width: 200px;
+  text-align: center;
+  font-size: 14px;
+  color: #444;
+  flex-shrink: 0;
+}
+
+/* 皮肤图片 */
+.skin-item img {
+  width: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 6px;
+}
+
+/* 玩家名 */
+.skin-item p {
+  margin: 0;
+  overflow-wrap: break-word;
+  word-break: break-word;
+	font-size: 18px;
+	color: #000000CC;
+	font-weight: bold;
+
+}
+.leaderboard-tabs {
+    display: flex;
+    margin-bottom: 1em; 
+	justify-content: center;
+}
+.tab-button {
+    margin-right: 0.5em;
+}
+
+.leaderboard-server-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 15px;
+
+}
+
+.leaderboard-tabs {
+  display: flex; 
+}
+
+.leaderboard-tabs .tab-button {
+  flex: 1;       
+  cursor: pointer;      
+}
+
+
+
+
+
+

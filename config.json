@@ -1,0 +1,316 @@
+{
+  "web": {
+    "host": "0.0.0.0",
+    "port": 80,
+    "enabled": true,
+    "debug": true,
+    "address_query_password": "1234",
+    "address_query_requires_password": false
+  },
+  "server": {
+    "show-subtitle": false,
+    "name": "CSUFTMC",
+    "subtitle": "这是一个假的副标题",
+    "friend": [
+      "Ceceport",
+      "WuLingXiao"
+    ],
+    "preview": {
+      "title": "嘿！这里是CSUFTMC",
+      "descr": "这里不仅是 Minecraft 服务器，更是每一位中南林学子专属的方块家园。我们致力于打造一个稳定、友好、充满创意的游戏社区。无论你是大手子还是新手小白，这里都有你的位置。立即点击下方按钮加入我们，书写属于你的篇章！<a href=\"http://47.121.128.34:1024/#preview\">点这里查看我们的服务器</a>"
+    },
+    "excluded_players_uuid": [
+      "27d12657-a04b-4d1c-a336-3a7b091b5def"
+    ]
+  },
+  "server_list": [
+    {
+      "name": "CSUFTMC",
+      "host": "frp-oak.com",
+      "port": 55907,
+      "description": "支持Java和基岩全部版本。CSUFTMC主服务器，支持多世界，无限拓展性，支持离线登录，提供长期支持。",
+      "map_url": null,
+      "version": "all_version",
+      "query_addresses": [
+        {
+          "description": "移动ipv6直连(推荐)",
+          "address": "ipv6.csuftmc.dpdns.org:25565"
+        },
+        {
+          "description": "广东三网(通用|备用)",
+          "address": "a.csuftmc.dpdns.org:55907"
+        },
+        {
+          "description": "广东电信(速度快|电信专用)",
+          "address": "hns.csuftmc.dpdns.org:25574"
+        }
+      ]
+    },
+    {
+      "name": "生存服4",
+      "host": "frp-oak.com",
+      "port": 37384,
+      "description": "仅支持Java1.21.10。小生存日常服。不提供长期支持，生命周期结束会提供存档文件。",
+      "map_url": null,
+      "version": "1.21.10",
+      "query_addresses": [
+        {
+          "description": "移动ipv6直连(推荐)",
+          "address": "ipv6.csuftmc.dpdns.org:25566"
+        },
+        {
+          "description": "广东三网(通用|备用)",
+          "address": "a.csuftmc.dpdns.org:37384"
+        }
+      ]
+    },
+    {
+      "name": "脆骨症3",
+      "host": "47.121.127.41",
+      "port": 25573,
+      "description": "一款围绕胸腔展开的偏冒险向的主题整合包。其所有的内容均围绕着提高胸腔Mod内容体验出发，设置了多个场景，允许玩家顺畅、充分的体验所有胸腔的相关内容以及其延展内容。",
+      "map_url": null,
+      "version": "1.19.2",
+      "query_addresses": [
+        {
+          "description": "移动ipv6直连(推荐)",
+          "address": "ipv6.csuftmc.dpdns.org:25573"
+        },
+        {
+          "description": "广东三网(通用)",
+          "address": "a.csuftmc.dpdns.org:25573"
+        }
+      ]
+    }
+  ],
+  "rank_list": [
+    {
+      "root_path": "/home/kanbara/MCSM/MinecraftServer/NeoHKSK",
+      "rank_name": "NeoHKSK主服",
+      "rank_items": [
+        {
+          "name": "总游戏时间",
+          "stat_key": "custom.minecraft:play_time",
+          "top_n": 15,
+          "reverse": true,
+          "unit_converter": "to_hours"
+        },
+        {
+          "name": "死亡次数",
+          "stat_key": "custom.minecraft:deaths",
+          "top_n": 15,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "输出伤害",
+          "stat_key": "custom.minecraft:damage_dealt",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_blood"
+        },
+        {
+          "name": "承受伤害",
+          "stat_key": "custom.minecraft:damage_taken",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_blood"
+        },
+        {
+          "name": "pvp中杀死玩家的数量",
+          "stat_key": "custom.minecraft:player_kills",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "骑将军移动的距离",
+          "stat_key": "custom.minecraft:pig_one_cm",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_m"
+        },
+        {
+          "name": "使用鞘翅飞行的距离",
+          "stat_key": "custom.minecraft:aviate_one_cm",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_m"
+        },
+        {
+          "name": "杀死生物的数量",
+          "stat_key": "custom.minecraft:mob_kills",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "杀死僵尸的数量",
+          "stat_key": "killed.minecraft:zombie",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "杀死小白的数量",
+          "stat_key": "killed.minecraft:skeleton",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        }
+      ]
+    },
+    {
+      "root_path": "/home/kanbara/MCSM/MinecraftServer/fabric1.20.10",
+      "rank_name": "生存服4",
+      "rank_items": [
+        {
+          "name": "总游戏时间",
+          "stat_key": "custom.minecraft:play_time",
+          "top_n": 15,
+          "reverse": true,
+          "unit_converter": "to_hours"
+        },
+        {
+          "name": "死亡次数",
+          "stat_key": "custom.minecraft:deaths",
+          "top_n": 15,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "输出伤害",
+          "stat_key": "custom.minecraft:damage_dealt",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_blood"
+        },
+        {
+          "name": "承受伤害",
+          "stat_key": "custom.minecraft:damage_taken",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_blood"
+        },
+        {
+          "name": "pvp中杀死玩家的数量",
+          "stat_key": "custom.minecraft:player_kills",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "骑将军移动的距离",
+          "stat_key": "custom.minecraft:pig_one_cm",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_m"
+        },
+        {
+          "name": "使用鞘翅飞行的距离",
+          "stat_key": "custom.minecraft:aviate_one_cm",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_m"
+        },
+        {
+          "name": "杀死生物的数量",
+          "stat_key": "custom.minecraft:mob_kills",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "杀死僵尸的数量",
+          "stat_key": "killed.minecraft:zombie",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "杀死小白的数量",
+          "stat_key": "killed.minecraft:skeleton",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        }
+      ]
+    },
+    {
+      "root_path": "/home/kanbara/MCSM/MinecraftServer/No_Flesh_Within_Chest-2",
+      "rank_name": "脆骨症3",
+      "rank_items": [
+        {
+          "name": "总游戏时间",
+          "stat_key": "custom.minecraft:play_time",
+          "top_n": 15,
+          "reverse": true,
+          "unit_converter": "to_hours"
+        },
+        {
+          "name": "死亡次数",
+          "stat_key": "custom.minecraft:deaths",
+          "top_n": 15,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "输出伤害",
+          "stat_key": "custom.minecraft:damage_dealt",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_blood"
+        },
+        {
+          "name": "承受伤害",
+          "stat_key": "custom.minecraft:damage_taken",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_blood"
+        },
+        {
+          "name": "pvp中杀死玩家的数量",
+          "stat_key": "custom.minecraft:player_kills",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "骑将军移动的距离",
+          "stat_key": "custom.minecraft:pig_one_cm",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_m"
+        },
+        {
+          "name": "使用鞘翅飞行的距离",
+          "stat_key": "custom.minecraft:aviate_one_cm",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_m"
+        },
+        {
+          "name": "杀死生物的数量",
+          "stat_key": "custom.minecraft:mob_kills",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "杀死僵尸的数量",
+          "stat_key": "killed.minecraft:zombie",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        },
+        {
+          "name": "杀死小白的数量",
+          "stat_key": "killed.minecraft:skeleton",
+          "top_n": 10,
+          "reverse": true,
+          "unit_converter": "to_num"
+        }
+      ]
+    }
+  ]
+}
